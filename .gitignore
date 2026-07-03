@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# VS Code settings
+.vscode/
+
+# Airflow logs and database
+logs/*
+!logs/.gitkeep
+airflow.db
+webserver_config.py
+
+# Generated Data files
+data/*
+!data/.gitkeep
+
+# System files
+.DS_Store
+Thumbs.db
+
+# PDF exports
+*.pdf
+
+# Private answers
+reponses_comprehension.md
+
+# Atelier instructions
+Atelier_Apache_AIRFLOW_v1.md
